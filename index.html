@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071a33">
+<script>document.documentElement.classList.add("js")</script>
+<title>Hóquei ao Minuto — Atualizações a cada minuto!</title>
+<meta name="description" content="Notícias, resultados e competições de hóquei em patins sénior em Portugal.">
+<style>
+:root{--navy:#071a33;--blue:#1265bd;--ice:#eef5fc;--ink:#10243d;--muted:#60748b;--line:#dce6f0;--white:#fff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{margin:0;background:#f4f7fb;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}img,picture,video,canvas,svg{max-width:100%;height:auto}iframe,embed,object{max-width:100%}iframe{border:0}.embed{position:relative;width:100%;aspect-ratio:16/9}.embed>iframe,.embed>video,.embed>object,.embed>embed{position:absolute;inset:0;width:100%;height:100%}.menu-btn{display:none}.sources-note{font-size:12px;color:#60748b;line-height:1.6;margin:15px 0 0}.top{background:var(--navy);color:#c9d8e9;font-size:12px;padding:9px 5vw;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{max-width:1180px;margin:auto;padding:17px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.4px;color:var(--navy);font-size:18px}.mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#1680e8,#06427f);display:grid;place-items:center;color:#fff;font-size:22px;box-shadow:0 6px 16px #1265bd33}.brand small{display:block;color:var(--blue);font-size:9px;letter-spacing:1.6px;margin-top:2px}.links{display:flex;gap:22px;font-size:13px;font-weight:750;color:#3e526a}.links a:hover{color:var(--blue)}
+main{max-width:1180px;margin:auto;padding:26px 22px 60px}.hero{background:linear-gradient(110deg,#06172e 0%,#0b3768 62%,#1265bd 100%);color:white;border-radius:24px;padding:42px;position:relative;overflow:hidden;min-height:290px;display:flex;align-items:center}.hero:after{content:"🏑";position:absolute;right:5%;font-size:170px;opacity:.12;transform:rotate(-18deg)}.hero-copy{max-width:650px;position:relative;z-index:1}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#9ccfff;font-weight:800}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.02;margin:14px 0}.hero p{color:#d7e8f8;line-height:1.6;max-width:560px;margin:0 0 23px}.btn{display:inline-block;background:#fff;color:#0b3e70;padding:12px 17px;border-radius:10px;font-size:13px;font-weight:850;margin-right:8px}.btn.alt{background:#ffffff18;color:#fff;border:1px solid #ffffff55}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:35px 0 15px}.section-head h2{margin:0;font-size:23px;color:var(--navy)}.section-head span{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.35fr 1fr;gap:18px}.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:21px;box-shadow:0 5px 20px #163b5c08}.panel h3{margin:0 0 14px;font-size:16px}.notice{background:#fff8e9;border:1px solid #f1dfb7;color:#75551c;border-radius:12px;padding:12px 14px;font-size:12px;line-height:1.5;margin:15px 0}
+.comps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.comp{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px;min-height:104px}.comp b{display:block;font-size:14px;color:var(--navy);margin-bottom:7px}.comp small{color:var(--muted);font-size:11px}
+.rowitem{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #edf1f6;font-size:13px}.rowitem:last-child{border:0}.tag{font-size:10px;background:#e8f2ff;color:#145da5;border-radius:20px;padding:5px 8px;font-weight:800;white-space:nowrap}
+.quick{display:flex;gap:10px;flex-wrap:wrap}.quick a{background:#edf4fc;border:1px solid #dce8f5;padding:11px 14px;border-radius:10px;font-size:12px;font-weight:800;color:#164e83}
+footer{background:var(--navy);color:#b9c9dc;padding:28px 5vw;font-size:12px;line-height:1.7}footer strong{color:#fff}.foot{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
+@media(max-width:760px){
+body{font-size:16px;overflow-wrap:break-word}
+.top{font-size:13px}
+.nav{gap:12px}.brand{min-width:0;min-height:44px;font-size:17px}.brand>span:last-child{min-width:0}.brand small{font-size:10px;letter-spacing:1.2px}.mark{flex:none;width:44px;height:44px}
+.links{flex-wrap:wrap;gap:4px 18px;font-size:16px}.links a{display:flex;align-items:center;min-height:44px}
+.js .menu-btn{display:inline-flex;flex:none;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--navy);cursor:pointer}
+.menu-btn svg{width:22px;height:22px}.menu-btn .close,.menu-btn[aria-expanded="true"] .open{display:none}.menu-btn[aria-expanded="true"] .close{display:block}
+.menu-btn:focus-visible,.links a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.js .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px #071a331a;padding:6px 15px 10px}
+.js .links.is-open{display:flex}.js .links a{min-height:48px;padding:0 4px;border-bottom:1px solid #edf1f6}.js .links a:last-child{border-bottom:0}
+.hero p{font-size:16px}.btn{display:inline-flex;align-items:center;min-height:44px;font-size:16px;margin-bottom:10px}
+.section-head{flex-wrap:wrap;align-items:baseline}.section-head span{font-size:14px}
+.panel h3{font-size:18px}.notice{font-size:16px}.rowitem{font-size:16px;align-items:center}.rowitem>span:first-child{min-width:0}.tag{font-size:13px}
+.comp b{font-size:17px}.comp small{font-size:16px}.comp{min-height:0}
+.quick a{display:inline-flex;align-items:center;min-height:44px;font-size:16px}.sources-note{font-size:16px}
+footer{font-size:16px}.eyebrow{font-size:13px}html:not(.js) .nav{flex-wrap:wrap}.hero{padding:30px 24px;min-height:280px}.hero:after{right:-15px;font-size:125px}.grid{grid-template-columns:1fr}.comps{grid-template-columns:repeat(2,1fr)}main{padding:18px 14px 42px}.nav{padding:13px 15px}.top{padding:8px 15px}}
+@media(max-width:420px){.comps{grid-template-columns:1fr}.hero h1{font-size:34px}.hero{padding:26px 20px}.brand{font-size:15px;gap:10px}.brand small{font-size:9px;letter-spacing:.8px}.btn{margin-right:6px}}
+</style>
+</head>
+<body>
+<div class="top"><span>HÓQUEI EM PATINS · PORTUGAL</span><span>Projeto independente · Informação sénior</span></div>
+<header><nav class="nav">
+<a class="brand" href="#"><span class="mark">🏑</span><span>HÓQUEI AO MINUTO<small>ATUALIZAÇÕES A CADA MINUTO!</small></span></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Abrir menu"><svg class="open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<div class="links" id="site-menu"><a href="#competicoes">Competições</a><a href="#resultados">Resultados</a><a href="#fontes">Fontes</a></div>
+</nav></header>
+<main>
+<section class="hero"><div class="hero-copy">
+<div class="eyebrow">A casa do hóquei sénior português</div>
+<h1>O hóquei nacional.<br>Num só lugar.</h1>
+<p>Notícias, resultados, calendários e classificações do hóquei em patins sénior em Portugal. Acompanha a modalidade de perto.</p>
+<a class="btn" href="#competicoes">Ver competições</a><a class="btn alt" href="#fontes">Fontes oficiais</a>
+</div></section>
+
+<div class="section-head"><h2>Segue o hóquei português</h2><span>Masculino e feminino · Séniores</span></div>
+<div class="grid">
+<section class="panel" id="resultados"><h3>Resultados e jogos</h3>
+<div class="notice"><strong>Nota:</strong> esta primeira versão ainda não está ligada a resultados em direto. Consulta as fontes oficiais abaixo para confirmares jogos, horários e resultados atualizados.</div>
+<div class="rowitem"><span>Campeonato Placard — 1.ª Divisão</span><span class="tag">Masculino</span></div>
+<div class="rowitem"><span>2.ª e 3.ª Divisões</span><span class="tag">Masculino</span></div>
+<div class="rowitem"><span>Campeonato Nacional</span><span class="tag">Feminino</span></div>
+</section>
+<section class="panel"><h3>O que vais encontrar</h3>
+<div class="rowitem"><span>Notícias e atualidade</span><span>01</span></div>
+<div class="rowitem"><span>Resultados e calendário</span><span>02</span></div>
+<div class="rowitem"><span>Classificações</span><span>03</span></div>
+<div class="rowitem"><span>Estatísticas e destaques</span><span>04</span></div>
+</section></div>
+
+<div class="section-head" id="competicoes"><h2>Competições em destaque</h2><span>Época sénior</span></div>
+<div class="comps">
+<div class="comp"><b>Campeonato Placard</b><small>1.ª Divisão · Masculino</small></div>
+<div class="comp"><b>2.ª Divisão</b><small>Campeonato nacional · Masculino</small></div>
+<div class="comp"><b>3.ª Divisão</b><small>Campeonato nacional · Masculino</small></div>
+<div class="comp"><b>Taça de Portugal</b><small>Masculino</small></div>
+<div class="comp"><b>Supertaça</b><small>Masculino</small></div>
+<div class="comp"><b>Elite Cup</b><small>Masculino</small></div>
+<div class="comp"><b>Campeonato Nacional</b><small>Seniores femininos</small></div>
+<div class="comp"><b>Taças e Supertaças</b><small>Seniores femininos</small></div>
+</div>
+
+<div class="section-head" id="fontes"><h2>Fontes de informação</h2><span>Consulta os dados atualizados</span></div>
+<div class="panel"><div class="quick">
+<a href="https://hp.fpp.pt/" target="_blank" rel="noopener">FPP · Hóquei</a>
+<a href="https://hoqueiempatins.pt/" target="_blank" rel="noopener">Hóquei em Patins</a>
+</div><p class="sources-note">As entidades e competições são apresentadas para orientação. O Hóquei ao Minuto é um projeto independente e não é um site oficial da Federação de Patinagem de Portugal.</p></div>
+</main>
+<footer><div class="foot"><div><strong>HÓQUEI AO MINUTO</strong><br>Atualizações a cada minuto!</div><div>Projeto independente dedicado ao hóquei em patins sénior em Portugal.<br>Não oficial · Sem ligação institucional à FPP.</div><div>© 2026 Hóquei ao Minuto</div></div></footer>
+<script>
+(function(){var b=document.querySelector(".menu-btn"),m=document.getElementById("site-menu");if(!b||!m)return;
+function set(o){b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"Fechar menu":"Abrir menu");m.classList.toggle("is-open",o)}
+b.addEventListener("click",function(){set(b.getAttribute("aria-expanded")!=="true")});
+m.addEventListener("click",function(e){if(e.target.closest("a"))set(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.classList.contains("is-open")){set(false);b.focus()}});
+document.addEventListener("click",function(e){if(m.classList.contains("is-open")&&!e.target.closest(".nav"))set(false)});
+matchMedia("(min-width:761px)").addEventListener("change",function(q){if(q.matches)set(false)});
+})();
+</script>
+</body></html>
